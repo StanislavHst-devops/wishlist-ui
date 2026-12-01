@@ -18,7 +18,6 @@
     "vue-router": "^4.2.1"
   },
   "devDependencies": {
-    "// vue" : "Add the following to your tsconfig.json file to enable type checking for Vue SFCs",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vue/tsconfig": "^0.8.1",
     "autoprefixer": "^10.4.20",
@@ -29,5 +28,6 @@
     "typescript": "~5.8.3",
     "vite": "^7.1.6",
     "vue-tsc": "^3.0.7"
-  }
+  },
+  "_comment_vue": "Add the following to your tsconfig.json file to enable type checking for Vue SFCs"
 }
