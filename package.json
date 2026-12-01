@@ -28,5 +28,6 @@
     "typescript": "~5.8.3",
     "vite": "^7.1.6",
     "vue-tsc": "^3.0.7"
-  }
+  },
+  "_comment_vue": "Add the following to your tsconfig.json file to enable type checking for Vue SFCs"
 }
